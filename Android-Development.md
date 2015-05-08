@@ -1,0 +1,2 @@
+Treinamento, em inglês, de desenvolvimento para android:http://developer.android.com/training/index.html
+Dá pra brincar e aplicar alguns conhecimentos no desenvolvimento para windows e windows phone mais tarde.
